@@ -21,3 +21,5 @@ _Note: It might be tedious to have to keep doing a Docker build and Docker run t
 3) run `npm start`
 4) You can now pull up `http://localhost:3000/` in your browser to see the app
      - Any time you save local changes, your browser will update with the changes.
+
+_NOTE: If you are developing on windows using WSL and changes are not updated to your browser, you will need to move your workspace to the linux filesystem. To find that, open `cmd` and type `explorer.exe \\wsl$` and file explorer will open with the WSL filesystem. Go to your `../home/username` directory and create a folder to work from._
