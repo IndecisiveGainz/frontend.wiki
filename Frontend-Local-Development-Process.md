@@ -1,12 +1,22 @@
 ### Pre-requisites
 - Docker is installed on your development machine
+- Node.js is installed on your development machine
 - You have cloned the frontend repo on your local machine
 
-### Steps:
-1) Pull the frontend repo
-3) `cd` into the root of the frontend repo
-4) run `docker build -f Dockerfile.dev .`
-5) run `docker run -p 3000:3000 <image_id>`
+### Steps for developing with Docker:
+1) `cd` into the root of the frontend repo
+2) run `docker build -f Dockerfile.dev .`
+3) run `docker run -p 3000:3000 <image_id>`
      - Here, `-p 3000:3000` maps the container's port to the host machine's port
      - _React's default port is 3000_
-6) You can now pull up `http://localhost:3000/` in your browser to see the app
+4) You can now pull up `http://localhost:3000/` in your browser to see the app
+
+_Note: It might be tedious to have to keep doing a Docker build and Docker run to view changes every time. So you may want to follow the guide below_
+
+### Steps for developing with React application server
+1) `cd` into the root of the frontend repo
+2) run `npm install` if you do not have a `node_modules` folder in your directory
+     - NOTE: Do not include `node_modules` in your committed / pushed changes
+3) run `npm start`
+4) You can now pull up `http://localhost:3000/` in your browser to see the app
+     - Any time you save local changes, your browser will update with the changes.
