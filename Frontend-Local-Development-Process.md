@@ -1,5 +1,8 @@
-_This guide assumes you have Docker installed._
+### Pre-requisites
+- Docker is installed on your development machine
+- You have cloned the frontend repo on your local machine
 
+### Steps:
 1) Pull the frontend repo
 3) `cd` into the root of the frontend repo
 4) run `docker build Dockerfile.dev`
