@@ -14,6 +14,7 @@
 _Note: It might be tedious to have to keep doing a Docker build and Docker run to view changes every time. So you may want to follow the guide below_
 
 ### Steps for developing with React application server
+0) _Note: You may want to open up a separate terminal for this_
 1) `cd` into the root of the frontend repo
 2) run `npm install` if you do not have a `node_modules` folder in your directory
      - NOTE: Do not include `node_modules` in your committed / pushed changes
